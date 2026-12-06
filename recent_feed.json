@@ -1,11 +1,5 @@
 [
   {
-    "site": "IIT Mandi",
-    "title": "Shortlisting Criteria and List of Provisionally Shortlisted Candidates for Admissions in EVEN Semester (2026–27).",
-    "link": "http://iitmandi.ac.in/pdf/admissions/C3DAR_Admissions_Shortlist_Notice_Even_2026_27.pdf",
-    "time_utc": "2026-12-02T18:39:16.907206+00:00"
-  },
-  {
     "site": "SarkariResult.com.cm",
     "title": "IBPS Clerk (CSA) 16th Pre Result 2026",
     "link": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
@@ -178,5 +172,11 @@
     "title": "CRPF Constable Tradesman PET / PST Admit Card 2026",
     "link": "https://sarkariresult.com.cm/crpf-tradesman-2026/",
     "time_utc": "2026-12-05T09:56:12.502196+00:00"
+  },
+  {
+    "site": "IIT (ISM) Dhanbad",
+    "title": "List of Shortlisted Candidates for Ph.D. Admission in the Department of Humanities and Social Sciences_04.12.2026",
+    "link": "https://www.iitism.ac.in/storage/notice-documents/notice_6b150eb78e3cc1796542135.pdf",
+    "time_utc": "2026-12-06T08:08:40.896187+00:00"
   }
 ]
