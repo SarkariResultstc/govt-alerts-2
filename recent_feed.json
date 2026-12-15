@@ -1,35 +1,5 @@
 [
   {
-    "site": "UGC",
-    "title": "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |",
-    "link": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
-    "time_utc": "2026-12-09T13:46:26.419506+00:00"
-  },
-  {
-    "site": "UGC",
-    "title": "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026",
-    "link": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
-    "time_utc": "2026-12-09T13:46:26.938832+00:00"
-  },
-  {
-    "site": "IIT (ISM) Dhanbad",
-    "title": "Notice regarding the list of provisionally eligible/ not eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
-    "link": "https://drive.google.com/file/d/1lJ85Z6Pvp8dB6kAl0I9GAI4yNjMoWaHr/view?usp=sharing",
-    "time_utc": "2026-12-09T13:49:38.093055+00:00"
-  },
-  {
-    "site": "IIT (ISM) Dhanbad",
-    "title": "Notice regarding the list of provisionally eligible/ not eligible candidates for promotion to the post of Technical Officer (Pay Level-10) through LDCE -2027",
-    "link": "https://drive.google.com/file/d/1HXeoeo6qpByqOfo1m7PuWFx01F4JcOjY/view?usp=sharing",
-    "time_utc": "2026-12-09T13:49:38.627210+00:00"
-  },
-  {
-    "site": "SarkariResult.com.cm",
-    "title": "RSSB REET Upper Teacher Final Result 2026",
-    "link": "https://sarkariresult.com.cm/rssb-reet-mains-upper-teacher-2026/",
-    "time_utc": "2026-12-09T13:49:56.486222+00:00"
-  },
-  {
     "site": "SarkariResult.com.cm",
     "title": "UPSC IES / ISS Final Result 2026",
     "link": "https://sarkariresult.com.cm/upsc-ies-iss-2026/",
@@ -178,5 +148,35 @@
     "title": "CWC Assistant Manager & Junior Executive Admit Card 2026",
     "link": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
     "time_utc": "2026-12-14T11:01:48.537426+00:00"
+  },
+  {
+    "site": "IIT (ISM) Dhanbad",
+    "title": "Notice regarding the syllabus of the Trade Test of CRF for promotion to the post of TO through LDCE-2027",
+    "link": "https://drive.google.com/file/d/1nBdiJW_CX900UDm06FGfaM3FHH4UX9gJ/view?usp=sharing",
+    "time_utc": "2026-12-15T08:33:25.717010+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "UPTET Revised Result 2026 – Out",
+    "link": "https://sarkariresult.com.cm/uptet-2026/",
+    "time_utc": "2026-12-15T08:33:42.347766+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "SSC JHT 2025 Final Result – Out",
+    "link": "https://sarkariresult.com.cm/ssc-chte-2025/",
+    "time_utc": "2026-12-15T08:33:42.969720+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "NICL Administrative Officer Mains Admit Card 2026",
+    "link": "https://sarkariresult.com.cm/nicl-ao-2026/",
+    "time_utc": "2026-12-15T08:33:43.564854+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "BHEL Artisan Various Trade Post Answer Key 2026",
+    "link": "https://sarkariresult.com.cm/bhel-artisan-various-trade-post-2026/",
+    "time_utc": "2026-12-15T08:33:44.138547+00:00"
   }
 ]
