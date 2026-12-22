@@ -1,29 +1,5 @@
 [
   {
-    "site": "IIT Bhubaneswar",
-    "title": "• Notice for registration of Autumn Supplementary Examination for the Academic Year 2026-27",
-    "link": "https://www.iitbbs.ac.in/index.php/notice-for-registration-of-autumn-supplementary-examination-for-the-academic-year-2026-27/",
-    "time_utc": "2026-12-18T15:33:15.734167+00:00"
-  },
-  {
-    "site": "IIT Mandi",
-    "title": "MS(Research) and PhD Admission for AY 2026-27,Final Selection Announcement -School of Management.",
-    "link": "http://iitmandi.ac.in/pdf/admissions/SOM_MS_R_PhD_2026_27.pdf",
-    "time_utc": "2026-12-18T15:34:33.855340+00:00"
-  },
-  {
-    "site": "IIT (ISM) Dhanbad",
-    "title": "Notice regarding Question Papers along with Answer Keys for the post of Technical Officer (PL-10) & Assistant Executive Engineer (PL-10) for promotion through LDCE for the vacancy year 2027",
-    "link": "https://www.iitism.ac.in/storage/notice-documents/notice_6b253858e2b641797601368.pdf",
-    "time_utc": "2026-12-18T15:34:57.590508+00:00"
-  },
-  {
-    "site": "SarkariResult.com.cm",
-    "title": "RRB NTPC Graduate Level Final Result 2026 – Out",
-    "link": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
-    "time_utc": "2026-12-18T15:35:17.393931+00:00"
-  },
-  {
     "site": "SarkariResult.com.cm",
     "title": "SSC MTS / Havaldar FRTA Result 2026 – Out",
     "link": "https://sarkariresult.com.cm/ssc-mts-havaldar-2026/",
@@ -178,5 +154,29 @@
     "title": "RPSC RAS Pre Result With Marks 2026 – Out",
     "link": "https://sarkariresult.com.cm/rpsc-ras-2026/",
     "time_utc": "2026-12-22T12:26:14.249618+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "UPSSSC Pharmacist Result 2026 – Out",
+    "link": "https://sarkariresult.com.cm/upsssc-pharmacist-2026/",
+    "time_utc": "2026-12-22T19:39:32.625777+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "RRB NTPC Graduate Level Final Result 2026",
+    "link": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+    "time_utc": "2026-12-22T19:39:33.254358+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "RRB Junior Engineer JE CBT-I Result 2026",
+    "link": "https://sarkariresult.com.cm/rrb-je-2026/",
+    "time_utc": "2026-12-22T19:39:33.746627+00:00"
+  },
+  {
+    "site": "SarkariResult.com.cm",
+    "title": "Delhi High Court JJA Mains Result 2026",
+    "link": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+    "time_utc": "2026-12-22T19:39:34.390888+00:00"
   }
 ]
